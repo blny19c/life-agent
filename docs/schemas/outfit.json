@@ -1,0 +1,28 @@
+{
+  "type": "outfit",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "date": "string (YYYY-MM-DD)",
+    "weather_brief": {
+      "temp_range_c": "[low, high]", "feels_like_c": "float", "condition": "string",
+      "precip_prob_pct": "int", "wind_kph": "float"
+    },
+    "occasion": "string",
+    "tiers": {
+      "conservative": {"items": {"top": "string", "outer": "string", "bottom": "string",
+                                   "shoes": "string", "accessories": ["string"]},
+                        "reason": "string", "temp_fit": "string"},
+      "recommended": {},
+      "adventurous": {}
+    },
+    "reminders": [{"kind": "umbrella|sunscreen|wind|cold", "text": "string"}]
+  },
+  "required_payload_fields": {
+    "city": {"type": "string"},
+    "weather_brief": {"type": "dict"},
+    "occasion": {"type": "string"},
+    "tiers": {"type": "dict"},
+    "reminders": {"type": "list"}
+  }
+}

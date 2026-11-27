@@ -1,0 +1,28 @@
+{
+  "type": "restaurant",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "queried_at": "string（HH:MM，营业状态判定时刻）",
+    "note": "string（数据来源合规提示）",
+    "restaurants": [{
+      "id": "string",
+      "name": "string",
+      "cuisine": "string",
+      "tags": ["string"],
+      "distance_m": "int",
+      "rating": "float",
+      "rating_count": "int",
+      "avg_price": "int（人均元）",
+      "open_status": "string（open | closing_soon | closed）",
+      "open_status_text": "string（营业中 | 即将打烊 | 已打烊/未开门）",
+      "hours_text": "string（如 11:00–次日02:00）",
+      "delivery": "bool",
+      "address": "string",
+      "nav_url": "string（导航跳转，mock 模式下点击提示待接入）"
+    }]
+  },
+  "required_payload_fields": {
+    "restaurants": {"type": "list"}
+  }
+}

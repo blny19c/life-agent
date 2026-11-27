@@ -1,0 +1,15 @@
+[Unit]
+Description=Life Agent (FastAPI)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/life-agent
+EnvironmentFile=-/opt/life-agent/.env
+ExecStart=/opt/life-agent/venv/bin/python -m app
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

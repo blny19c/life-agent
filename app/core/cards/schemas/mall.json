@@ -1,0 +1,31 @@
+{
+  "type": "mall",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "queried_at": "string（HH:MM）",
+    "note": "string",
+    "malls": [
+      {
+        "id": "string（高德 POI id，查内部店铺用）",
+        "name": "string",
+        "tags": [
+          "string"
+        ],
+        "distance_m": "int",
+        "rating": "float",
+        "open_status": "string（open | closing_soon | closed | unknown）",
+        "open_status_text": "string",
+        "hours_text": "string",
+        "address": "string",
+        "nav_url": "string",
+        "has_children": "bool（数据源是否提供内部店铺子 POI）"
+      }
+    ]
+  },
+  "required_payload_fields": {
+    "malls": {
+      "type": "list"
+    }
+  }
+}

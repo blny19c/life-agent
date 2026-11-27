@@ -1,0 +1,31 @@
+{
+  "type": "attraction",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "queried_at": "string（HH:MM）",
+    "note": "string",
+    "attractions": [
+      {
+        "id": "string",
+        "name": "string",
+        "tags": [
+          "string"
+        ],
+        "distance_m": "int",
+        "rating": "float",
+        "ticket_yuan": "int（门票估算，0=免费或未提供）",
+        "open_status": "string",
+        "open_status_text": "string",
+        "hours_text": "string",
+        "address": "string",
+        "nav_url": "string"
+      }
+    ]
+  },
+  "required_payload_fields": {
+    "attractions": {
+      "type": "list"
+    }
+  }
+}

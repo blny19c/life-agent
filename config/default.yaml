@@ -1,0 +1,51 @@
+app:
+  name: Life Agent
+  host: 0.0.0.0
+  port: 8000
+  data_dir: data
+auth:
+  mode: single_user
+  invite_codes:
+  - LA-F6EC0A66
+  - LA-129E7726
+  - LA-0EDCF3E3
+  - LA-03A4BC06
+  - LA-B9948ABD
+  session_days: 30
+  local_user_id: local
+location:
+  default_city: 杭州市
+  allow_browser_geo: true
+providers:
+  weather:
+    mode: real
+    scenario: autumn
+    cache_ttl_s: 3600
+    real:
+      vendor: qweather
+      api_key_env: LIFE_AGENT_QWEATHER_KEY
+  places:
+    mode: real
+    cache_ttl_s: 600
+    real:
+      vendor: amap
+      api_key_env: LIFE_AGENT_AMAP_KEY
+  distance:
+    mode: real
+    real:
+      vendor: amap
+      api_key_env: LIFE_AGENT_AMAP_KEY
+user:
+  home_location: ''
+modules:
+  m1_profile: true
+  m2_environment: true
+  m3_outfit: true
+  m4_food: true
+  m5_schedule: true
+conversation:
+  history_window: 20
+  max_tool_steps: 5
+observability:
+  log_level: INFO
+  log_file: data/life_agent.log

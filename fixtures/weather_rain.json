@@ -1,0 +1,216 @@
+{
+  "scenario": "rain",
+  "city": "杭州市",
+  "note": "mock 数据，由 scripts/gen_weather_fixtures.py 生成",
+  "current": {
+    "temp_c": 18.1,
+    "feels_like_c": 16.6,
+    "condition": "小雨",
+    "humidity_pct": 88,
+    "precip_prob_pct": 80,
+    "wind_dir": "北",
+    "wind_kph": 18,
+    "uv_index": 1,
+    "aqi": 35,
+    "aqi_level": "优"
+  },
+  "hourly": [
+    {
+      "hour": "00:00",
+      "temp_c": 14.1,
+      "feels_like_c": 12.6,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "01:00",
+      "temp_c": 14.4,
+      "feels_like_c": 12.9,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "02:00",
+      "temp_c": 14.7,
+      "feels_like_c": 13.2,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "03:00",
+      "temp_c": 14.3,
+      "feels_like_c": 12.8,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "04:00",
+      "temp_c": 15.5,
+      "feels_like_c": 14.0,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "05:00",
+      "temp_c": 15.9,
+      "feels_like_c": 14.4,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "06:00",
+      "temp_c": 16.7,
+      "feels_like_c": 15.2,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "07:00",
+      "temp_c": 16.8,
+      "feels_like_c": 15.3,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "08:00",
+      "temp_c": 17.4,
+      "feels_like_c": 15.9,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "09:00",
+      "temp_c": 18.1,
+      "feels_like_c": 16.6,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "10:00",
+      "temp_c": 18.1,
+      "feels_like_c": 16.6,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "11:00",
+      "temp_c": 18.4,
+      "feels_like_c": 16.9,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "12:00",
+      "temp_c": 17.8,
+      "feels_like_c": 16.3,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "13:00",
+      "temp_c": 17.7,
+      "feels_like_c": 16.2,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "14:00",
+      "temp_c": 18.0,
+      "feels_like_c": 16.5,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "15:00",
+      "temp_c": 17.2,
+      "feels_like_c": 15.7,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "16:00",
+      "temp_c": 16.7,
+      "feels_like_c": 15.2,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "17:00",
+      "temp_c": 16.3,
+      "feels_like_c": 14.8,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "hour": "18:00",
+      "temp_c": 15.2,
+      "feels_like_c": 13.7,
+      "condition": "阴",
+      "precip_prob_pct": 11
+    },
+    {
+      "hour": "19:00",
+      "temp_c": 14.4,
+      "feels_like_c": 12.9,
+      "condition": "阴",
+      "precip_prob_pct": 11
+    },
+    {
+      "hour": "20:00",
+      "temp_c": 14.3,
+      "feels_like_c": 12.8,
+      "condition": "阴",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "21:00",
+      "temp_c": 14.0,
+      "feels_like_c": 12.5,
+      "condition": "阴",
+      "precip_prob_pct": 21
+    },
+    {
+      "hour": "22:00",
+      "temp_c": 13.7,
+      "feels_like_c": 12.2,
+      "condition": "阴",
+      "precip_prob_pct": 21
+    },
+    {
+      "hour": "23:00",
+      "temp_c": 14.1,
+      "feels_like_c": 12.6,
+      "condition": "阴",
+      "precip_prob_pct": 19
+    }
+  ],
+  "daily_3d": [
+    {
+      "date_offset": 0,
+      "high_c": 18,
+      "low_c": 14,
+      "condition": "小雨",
+      "precip_prob_pct": 80
+    },
+    {
+      "date_offset": 1,
+      "high_c": 19,
+      "low_c": 14,
+      "condition": "阴",
+      "precip_prob_pct": 30
+    },
+    {
+      "date_offset": 2,
+      "high_c": 21,
+      "low_c": 15,
+      "condition": "多云",
+      "precip_prob_pct": 10
+    }
+  ],
+  "alerts": [
+    {
+      "kind": "rain",
+      "text": "14:00–18:00 小雨渐止，傍晚后转阴"
+    }
+  ]
+}

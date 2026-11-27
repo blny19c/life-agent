@@ -1,0 +1,14 @@
+# Caddy 反向代理：自动 HTTPS（Let's Encrypt），80 强制跳 443
+# 启用方式（域名解析生效 + 备案通过后）：
+#   sudo cp /etc/caddy/Caddyfile.deployment /etc/caddy/Caddyfile
+#   sudo systemctl reload caddy
+
+life1145134-agent.cn, www.life1145134-agent.cn {
+    reverse_proxy 127.0.0.1:8000
+    encode gzip
+
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options "nosniff"
+    }
+}

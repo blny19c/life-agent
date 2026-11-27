@@ -1,0 +1,26 @@
+{
+  "type": "weather",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "date": "string (YYYY-MM-DD)",
+    "current": {
+      "temp_c": "float", "feels_like_c": "float", "condition": "string",
+      "humidity_pct": "int", "precip_prob_pct": "int",
+      "wind_dir": "string", "wind_kph": "float",
+      "uv_index": "int", "aqi": "int", "aqi_level": "string"
+    },
+    "hourly": [{"hour": "HH:MM", "temp_c": "float", "feels_like_c": "float",
+                 "condition": "string", "precip_prob_pct": "int"}],
+    "daily_3d": [{"date_offset": "int", "high_c": "int", "low_c": "int",
+                   "condition": "string", "precip_prob_pct": "int"}],
+    "alerts": [{"kind": "string", "text": "string"}]
+  },
+  "required_payload_fields": {
+    "city": {"type": "string"},
+    "current": {"type": "dict"},
+    "hourly": {"type": "list"},
+    "daily_3d": {"type": "list"},
+    "alerts": {"type": "list"}
+  }
+}

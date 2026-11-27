@@ -1,0 +1,23 @@
+{
+  "type": "recipe",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "date": "string (YYYY-MM-DD)",
+    "occasion_note": "string（一顿饭的定位，如：清淡晚餐 / 减脂餐）",
+    "recipes": [{
+      "name": "string",
+      "ingredients": [{"name": "string", "amount": "string"}],
+      "steps": "string（3–5 步摘要，步骤间用；分隔）",
+      "total_minutes": "int",
+      "difficulty": "string（简单/中等/较难）",
+      "taste_tags": ["string"],
+      "kcal_per_serving": "int（每份热量估算）"
+    }],
+    "avoid_applied": ["string（已应用的忌口/约束，如不吃辣、香菜过敏）"]
+  },
+  "required_payload_fields": {
+    "recipes": {"type": "list"},
+    "avoid_applied": {"type": "list"}
+  }
+}

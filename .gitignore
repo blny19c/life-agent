@@ -1,0 +1,23 @@
+# ===== 密钥与环境（绝不上传）=====
+.env
+data/
+*.log
+
+# ===== Python =====
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ===== 前端 =====
+web/node_modules/
+web/dist/
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE 与构建缓存 =====
+.idea/
+*.tar.gz
+*.tsbuildinfo

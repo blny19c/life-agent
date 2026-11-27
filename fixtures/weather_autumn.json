@@ -1,0 +1,211 @@
+{
+  "scenario": "autumn",
+  "city": "杭州市",
+  "note": "mock 数据，由 scripts/gen_weather_fixtures.py 生成",
+  "current": {
+    "temp_c": 16.9,
+    "feels_like_c": 15.9,
+    "condition": "多云",
+    "humidity_pct": 62,
+    "precip_prob_pct": 15,
+    "wind_dir": "东北",
+    "wind_kph": 12,
+    "uv_index": 3,
+    "aqi": 58,
+    "aqi_level": "良"
+  },
+  "hourly": [
+    {
+      "hour": "00:00",
+      "temp_c": 10.3,
+      "feels_like_c": 9.3,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "01:00",
+      "temp_c": 10.0,
+      "feels_like_c": 9.0,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "02:00",
+      "temp_c": 10.9,
+      "feels_like_c": 9.9,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "03:00",
+      "temp_c": 11.7,
+      "feels_like_c": 10.7,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "04:00",
+      "temp_c": 13.2,
+      "feels_like_c": 12.2,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "05:00",
+      "temp_c": 14.2,
+      "feels_like_c": 13.2,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "06:00",
+      "temp_c": 15.5,
+      "feels_like_c": 14.5,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "07:00",
+      "temp_c": 15.5,
+      "feels_like_c": 14.5,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "08:00",
+      "temp_c": 16.7,
+      "feels_like_c": 15.7,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "09:00",
+      "temp_c": 16.9,
+      "feels_like_c": 15.9,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "10:00",
+      "temp_c": 17.5,
+      "feels_like_c": 16.5,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "11:00",
+      "temp_c": 18.0,
+      "feels_like_c": 17.0,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "12:00",
+      "temp_c": 17.3,
+      "feels_like_c": 16.3,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "13:00",
+      "temp_c": 17.1,
+      "feels_like_c": 16.1,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "14:00",
+      "temp_c": 17.0,
+      "feels_like_c": 16.0,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "15:00",
+      "temp_c": 15.9,
+      "feels_like_c": 14.9,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "16:00",
+      "temp_c": 15.1,
+      "feels_like_c": 14.1,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "17:00",
+      "temp_c": 14.3,
+      "feels_like_c": 13.3,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "18:00",
+      "temp_c": 12.6,
+      "feels_like_c": 11.6,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "19:00",
+      "temp_c": 11.9,
+      "feels_like_c": 10.9,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "20:00",
+      "temp_c": 10.9,
+      "feels_like_c": 9.9,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "21:00",
+      "temp_c": 10.2,
+      "feels_like_c": 9.2,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "22:00",
+      "temp_c": 10.5,
+      "feels_like_c": 9.5,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "hour": "23:00",
+      "temp_c": 9.5,
+      "feels_like_c": 8.5,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    }
+  ],
+  "daily_3d": [
+    {
+      "date_offset": 0,
+      "high_c": 18,
+      "low_c": 10,
+      "condition": "多云",
+      "precip_prob_pct": 15
+    },
+    {
+      "date_offset": 1,
+      "high_c": 18,
+      "low_c": 10,
+      "condition": "小雨转阴",
+      "precip_prob_pct": 70
+    },
+    {
+      "date_offset": 2,
+      "high_c": 17,
+      "low_c": 9,
+      "condition": "阴",
+      "precip_prob_pct": 30
+    }
+  ],
+  "alerts": []
+}

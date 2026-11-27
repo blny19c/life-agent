@@ -1,0 +1,34 @@
+{
+  "type": "itinerary",
+  "schema_version": "1.0",
+  "payload_fields": {
+    "city": "string",
+    "date": "string (YYYY-MM-DD)",
+    "weather_note": "string（天气联动说明：雨/高温/大风如何影响出行建议）",
+    "timeline": [{
+      "time": "string（HH:MM）",
+      "kind": "string（event | meal | buffer）",
+      "title": "string",
+      "location": "string | null",
+      "importance": "int 1-3（event 才有）"
+    }],
+    "departures": [{
+      "event_title": "string",
+      "starts_at": "string（HH:MM）",
+      "suggested_departure": "string（HH:MM）",
+      "buffer_minutes": "int",
+      "options": [{
+        "mode": "string（步行/骑行/公交/地铁/打车/自驾）",
+        "distance_km": "float",
+        "minutes": "int",
+        "cost_yuan": "float",
+        "recommended": "bool",
+        "note": "string"
+      }]
+    }]
+  },
+  "required_payload_fields": {
+    "timeline": {"type": "list"},
+    "departures": {"type": "list"}
+  }
+}
